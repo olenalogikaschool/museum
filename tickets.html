@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Квитки - Museum ECmiX</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1 class="h1a">🏛️ Museum ECmiX</h1>
+        <nav>
+            <a class="a1" href="index.html">Про музей</a>
+            <a class="a1" href="ababa.html">🗿 Статуї</a>
+            <a class="a1" href="babab.html">🖼️ Картини</a>
+            <a class="a1" href="masters.html">🎨 Майстер-класи</a>
+            <a class="a1" href="tickets.html">🎟️ Квитки</a>
+        </nav>
+    </header>
+    <main>
+        <div class="page-title">
+            <h1>🎟️ Обирай свій квиток до світу мистецтва</h1>
+            <p>Заповніть форму нижче, щоб забронювати місце</p>
+        </div>
+        
+        <div class="tickets-grid">
+            <div class="ticket-card">
+                <h2>🏛️ Вхідний квиток</h2>
+                <p>Відвідування всіх виставкових залів (статуї + картини)</p>
+                <div class="ticket-price">200 грн</div>
+                <p class="ticket-note">Пільговий (студенти/пенсіонери): 120 грн</p>
+            </div>
+            <div class="ticket-card">
+                <h2>🎧 Екскурсія + Квиток</h2>
+                <p>Оглядова екскурсія з гідом + вхідний квиток</p>
+                <div class="ticket-price">350 грн</div>
+                <p class="ticket-note">Тривалість: 1.5 години</p>
+            </div>
+            <div class="ticket-card">
+                <h2>🎨 Майстер-клас + Вхідний</h2>
+                <p>Комбо: відвідування музею + будь-який майстер-клас</p>
+                <div class="ticket-price">500-700 грн</div>
+                <p class="ticket-note">Економія до 100 грн</p>
+            </div>
+        </div>
+
+        <div class="booking-form">
+            <h2>📝 Замовлення квитків</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Ваше ім'я:</label>
+                    <input type="text" id="name" name="name" required placeholder="Іван Петренко">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="ivan@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+38 (099) 123-45-67">
+                </div>
+                <div class="form-group">
+                    <label for="ticket-type">Тип квитка:</label>
+                    <select id="ticket-type" name="ticket-type">
+                        <option value="entrance">Вхідний квиток (200 грн)</option>
+                        <option value="guide">Екскурсія + Квиток (350 грн)</option>
+                        <option value="master-paint">МК Живопис + Музей (550 грн)</option>
+                        <option value="master-clay">МК Глина + Музей (650 грн)</option>
+                        <option value="master-sketch">МК Скетчинг + Музей (450 грн)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Дата візиту:</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="count">Кількість осіб:</label>
+                    <input type="number" id="count" name="count" min="1" max="20" value="1">
+                </div>
+                <button type="submit" class="submit-btn">📩 Замовити квиток</button>
+                <p class="form-note">Після відправки форми наш менеджер зателефонує вам для підтвердження.</p>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>🏛️ Museum ECmiX</h3>
+                <p>Мистецтво, що надихає</p>
+            </div>
+            <div class="footer-section">
+                <h3>📍 Контакти</h3>
+                <p>м. Сторожинець, вул. Ліни Костенко 12А</p>
+                <p>📞 +38 (099) 123-45-67</p>
+                <p>✉️ info@ecmix.museum</p>
+            </div>
+            <div class="footer-section">
+                <h3>🕒 Графік роботи</h3>
+                <p>Середа - Неділя: 10:00 - 19:00</p>
+                <p>Понеділок - Вівторок: вихідний</p>
+            </div>
+            <div class="footer-section">
+                <h3>🌐 Ми в соцмережах</h3>
+                <div class="social-links">
+                    <a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">TikTok</a>
+                </div>
+                <p class="copyright">© 2024 Автори: Остапчук Д., Олена К.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
